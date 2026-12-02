@@ -1,42 +1,41 @@
-Hi, I'm Gahan 👋
+## Hi, I'm Gahan 👋
 
-I'm an AI Solutions Engineer who enjoys figuring out how things work, experimenting with new ideas, and building with AI.
+**AI Solutions Engineer | Generative AI | Machine Learning**
 
-I'm particularly interested in Generative AI, machine learning, RAG systems, agentic AI and the engineering that brings these pieces together.
+I'm an engineer who enjoys figuring out how things work, exploring new ideas, and understanding how technology can be used to solve problems. I'm particularly interested in Generative AI, Machine Learning, RAG systems, Agentic AI, and the engineering that brings them together.
 
-I like exploring different approaches, understanding the tradeoffs behind them, and getting my hands dirty with implementation. I'm as interested in why something works as I am in making it work.
+I'm as interested in why something works as I am in making it work.
 
-What I Like Exploring
+## Areas of Interest
 
-* Generative AI: Working with LLMs, prompt engineering, tool calling and structured outputs.
-* Agentic AI: Exploring multi agent systems, orchestration and AI driven workflows.
-* RAG: Retrieval strategies, embeddings, hybrid search, reranking and context engineering.
-* Machine Learning: Predictive modelling, clustering and practical ML applications.
-* Computer Vision: Image recognition, object detection and multimodal systems.
-* AI Engineering: Building APIs, connecting services, working with data and thinking about system architecture.
+- **Generative AI:** LLMs, prompt engineering, tool calling, structured outputs, multimodal models
+- **Agentic AI:** multi-agent systems, orchestration, reasoning, AI-driven workflows
+- **Retrieval Engineering:** RAG architectures, embeddings, hybrid search, reranking, context engineering
+- **Machine Learning:** supervised and unsupervised learning, clustering, predictive modelling
+- **Computer Vision:** image recognition, object detection, multimodal AI
+- **AI Systems Engineering:** model integrations, APIs, backend architecture, system design
 
-My Tech Stack
+## Technical Stack
 
-Area| Technologies
-Languages| Python, SQL
-AI Models| OpenAI, Gemini, Hugging Face
-Frameworks| LangChain, LangGraph
-Retrieval| FAISS, BM25, Embeddings
-Machine Learning| scikit learn, TensorFlow, PyTorch
-Computer Vision| YOLOv5, OpenCV
-Backend| FastAPI, Flask
-Databases| PostgreSQL, Supabase
-Infrastructure| MCP, OpenAPI, Microsoft Azure
+- **Languages:** Python · SQL
+- **AI Models & Platforms:** OpenAI · Gemini · Hugging Face
+- **Frameworks:** LangChain · LangGraph
+- **Retrieval & Search:** FAISS · BM25 · Vector Embeddings
+- **Machine Learning:** scikit-learn · TensorFlow · PyTorch
+- **Computer Vision:** YOLOv5 · OpenCV
+- **Backend:** FastAPI · Flask
+- **Databases:** PostgreSQL · Supabase
+- **Infrastructure & Cloud:** MCP · OpenAPI · Microsoft Azure
 
-A Little About How I Think
+## Engineering Philosophy
 
-I don't like limiting myself to one corner of AI. There's a lot to learn across models, retrieval, agents, infrastructure and software engineering, and I enjoy connecting those pieces.
+I don't like limiting myself to one corner of AI. There's a lot to understand across models, retrieval, agents, infrastructure, and software engineering, and I enjoy learning how these pieces fit together.
 
-I believe the best way to learn is to build, test ideas, get things wrong, understand why, and try again. I'm always curious about what can be done better.
+Build something, understand what happens under the hood, evaluate the results, and keep improving.
 
-Find Me Around the Web
+**Real world deployment > demos.**
 
-* "LinkedIn" (https://www.linkedin.com/in/gahan-kumar-lal/)
-* "Email" (mailto:lalgahan@gmail.com)
+## Connect
 
-Always learning. Always building. Always curious.
+- [LinkedIn](https://www.linkedin.com/in/gahan-kumar-lal/)
+- [Email](mailto:lalgahan@gmail.com)
