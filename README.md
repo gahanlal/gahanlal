@@ -1,72 +1,42 @@
+Hi, I'm Gahan 👋
 
-# Gahan Lal
+I'm an AI Solutions Engineer who enjoys figuring out how things work, experimenting with new ideas, and building with AI.
 
-**Generative AI Engineer**
-Building **agentic systems, RAG pipelines, and production-grade AI products**
+I'm particularly interested in Generative AI, machine learning, RAG systems, agentic AI and the engineering that brings these pieces together.
 
----
+I like exploring different approaches, understanding the tradeoffs behind them, and getting my hands dirty with implementation. I'm as interested in why something works as I am in making it work.
 
-## What I Build
+What I Like Exploring
 
-* Multi-agent AI systems with reasoning + tool use
-* Retrieval systems with **query expansion + reranking (BM25)**
-* End-to-end LLM applications used by real users
-* Scalable AI backends (FastAPI, async pipelines)
+* Generative AI: Working with LLMs, prompt engineering, tool calling and structured outputs.
+* Agentic AI: Exploring multi agent systems, orchestration and AI driven workflows.
+* RAG: Retrieval strategies, embeddings, hybrid search, reranking and context engineering.
+* Machine Learning: Predictive modelling, clustering and practical ML applications.
+* Computer Vision: Image recognition, object detection and multimodal systems.
+* AI Engineering: Building APIs, connecting services, working with data and thinking about system architecture.
 
----
+My Tech Stack
 
-## Selected Work
+Area| Technologies
+Languages| Python, SQL
+AI Models| OpenAI, Gemini, Hugging Face
+Frameworks| LangChain, LangGraph
+Retrieval| FAISS, BM25, Embeddings
+Machine Learning| scikit learn, TensorFlow, PyTorch
+Computer Vision| YOLOv5, OpenCV
+Backend| FastAPI, Flask
+Databases| PostgreSQL, Supabase
+Infrastructure| MCP, OpenAPI, Microsoft Azure
 
-### Newsopia
+A Little About How I Think
 
-Multi-agent news intelligence system
+I don't like limiting myself to one corner of AI. There's a lot to learn across models, retrieval, agents, infrastructure and software engineering, and I enjoy connecting those pieces.
 
-* 17-agent architecture (LangGraph)
-* Cross-verification across 120+ sources
-* 11-domain knowledge graph with causal reasoning
-* Real-time financial + market intelligence
+I believe the best way to learn is to build, test ideas, get things wrong, understand why, and try again. I'm always curious about what can be done better.
 
-→ [https://newsopia.streamlit.app](https://newsopia.streamlit.app)
+Find Me Around the Web
 
----
+* "LinkedIn" (https://www.linkedin.com/in/gahan-kumar-lal/)
+* "Email" (mailto:lalgahan@gmail.com)
 
-### Gourmate
-
-Multi-modal AI kitchen system
-
-* Vision-based ingredient detection (GPT + YOLO)
-* Context-aware recipe generation (RAG)
-* ML-driven personalization engine
-* Multi-mode architecture (individual / family / bartender)
-
-→ [https://gourmate.streamlit.app](https://gourmate.streamlit.app)
-
----
-
-## Stack
-
-**GenAI**: OpenAI, Gemini, LangChain, LangGraph
-**Systems**: RAG, Agentic Workflows, Prompt Engineering
-**Backend**: Python, FastAPI, Flask
-**Data**: PostgreSQL, Supabase
-**ML/CV**: scikit-learn, YOLOv5, TensorFlow
-
----
-
-## Focus
-
-* Agentic AI
-* AI product engineering
-* Real-world deployment > demos
-
----
-
-## Contact
-
-**Email**: [lalgahan@gmail.com](mailto:lalgahan@gmail.com)
-
----
-
-##
-
-> Build things that work.
+Always learning. Always building. Always curious.
